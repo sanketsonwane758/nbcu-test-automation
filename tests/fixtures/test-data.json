@@ -15,5 +15,15 @@
       "open": "open",
       "done": "done"
     }
+  },
+  "epmcdmetst-60937": {
+    "createTodo": {
+      "title": "EPMCDMETST-60937 UI todo",
+      "description": "Todo created with metadata via Playwright",
+      "priority": "HIGH",
+      "category": "WORK",
+      "dueDate": "2026-08-26",
+      "saveButtonText": "Save"
+    }
   }
 }
